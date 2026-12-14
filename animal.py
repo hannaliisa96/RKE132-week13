@@ -29,8 +29,8 @@ class Cat(Animal):
     def hiss(self):
         print(f"{self.name}: Hiss!")
 
-    def cat_sees(self, other):
-        super().cat_sees(other)
+    def sees(self, other):
+        super().sees(other)
 
         if isinstance(other, Dog):
             self.hiss()
